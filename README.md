@@ -1,5 +1,13 @@
 # NetworkDriveReconnector for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/plugins/system-utilities/utilities/networkdrivereconnector
+- Original author(s): FreakyJ
+- Licence: GNU General Public License (per the original extension listing).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 A MediaPortal **process plugin** that reconnects mapped network drives when
 MediaPortal starts (Windows often loses drive mappings after sleep/standby or
 a logon with different credentials). For every configured drive it checks
